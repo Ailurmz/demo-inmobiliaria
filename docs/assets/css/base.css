@@ -1,8 +1,8 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
-body{margin:0;background:var(--c-noche);color:var(--c-tinta);font:var(--p-texto) var(--t-m)/1.5 var(--f);-webkit-font-smoothing:antialiased;font-feature-settings:"lnum"}
+body{margin:0;background:var(--c-noche);color:var(--c-tinta);font:var(--p-texto) var(--t-m)/1.6 var(--f);-webkit-font-smoothing:antialiased;font-feature-settings:"lnum"}
 main{overflow-x:clip} h1,h2,h3,p,figure,ul,ol,dl,dd,fieldset{margin:0;padding:0} ul,ol{list-style:none} fieldset{border:0;min-width:0}
-h1,h2,h3{font-weight:var(--p-titulo);line-height:1.06;letter-spacing:-.012em;text-wrap:balance} p{text-wrap:pretty}
+h1,h2,h3{font-weight:var(--p-titulo);line-height:1.12;letter-spacing:-.025em;text-wrap:balance} p{text-wrap:pretty}
 img{display:block;max-width:100%;height:auto} a{color:inherit} button,input,textarea,select{font:inherit;color:inherit} button{cursor:pointer}
 :focus-visible{outline:2px solid var(--c-bronce);outline-offset:4px} [data-tema=noche] :focus-visible,[data-tema=noche]:focus-visible{outline-color:var(--c-champan)}
 [data-tema=noche]{background:var(--c-noche);color:var(--c-marfil);--fondo:var(--c-noche)} [data-tema=dia]{background:var(--c-marfil);color:var(--c-tinta);--fondo:var(--c-marfil)}

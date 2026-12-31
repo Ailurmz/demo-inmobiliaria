@@ -31,4 +31,4 @@ No edites los HTML a mano: cambiá `fuentes/sitio.py` y corré `python3 -B fuent
 
 ## Licencias
 
-Tipografía Ysabeau, SIL Open Font License (`docs/assets/fonts/LICENCIA-Ysabeau.txt`). Las imágenes son renders propios.
+Tipografía Kumbh Sans, SIL Open Font License (`docs/assets/fonts/LICENCIA-KumbhSans.txt`). Las imágenes son renders propios.

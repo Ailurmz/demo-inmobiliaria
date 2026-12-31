@@ -35,7 +35,7 @@ def pagina(fn,titulo,desc,cuerpo,tema='noche',scripts=(),cab='',actual=''):
 <meta name="theme-color" content="{'#212A35' if tema=='noche' else '#F3F1EA'}">
 <meta property="og:type" content="website"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="assets/img/og.jpg">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/ysabeau.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/kumbh-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script>matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.add('viva')</script>
 {cab}<link rel="stylesheet" href="assets/css/tokens.css"><link rel="stylesheet" href="assets/css/base.css"><link rel="stylesheet" href="assets/css/components.css"><link rel="stylesheet" href="assets/css/sections.css">
 </head>
