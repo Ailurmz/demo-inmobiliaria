@@ -1,0 +1,16 @@
+/* Tokens de marca. En WordPress pasan a theme.json */
+@font-face{font-family:"Ysabeau";src:url(../fonts/ysabeau.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+:root{
+  /* color: paleta tomada de la referencia */
+  --c-noche:#212A35; --c-honda:#18202B; --c-fondo:#10161E; --c-pizarra:#2C3644; --c-oro:#C99A5C; --c-champan:#D8B284; --c-bronce:#795627; --c-marfil:#F3F1EA; --c-papel:#FDFCFA;
+  --c-tinta:#20242B; --c-tinta-2:#59616A; --c-niebla:#C7CBC5; --c-error:#9B2C1D;
+  /* tipografia */
+  --f:"Ysabeau",Optima,Candara,"Gill Sans",sans-serif; --p-titulo:300; --p-texto:450; --p-medio:600;
+  --t-xs:1rem; --t-s:1.0625rem; --t-m:clamp(1.1875rem,1.12rem + .25vw,1.375rem); --t-l:clamp(1.4rem,1.2rem + .9vw,2.05rem); --t-xl:clamp(2.2rem,1.4rem + 3.1vw,4.4rem); --t-xxl:clamp(2.8rem,1.4rem + 5.6vw,6.8rem);
+  /* espacio */
+  --e-3:1.5rem; --e-4:2.5rem; --e-5:4rem; --e-6:clamp(5rem,3rem + 7vw,10rem); --margen:clamp(1.25rem,4.5vw,5rem);
+  /* forma */
+  --linea:1px solid color-mix(in srgb,currentColor 26%,transparent);
+  /* movimiento: puertas que se abren desde el centro */
+  --m-puerta:cubic-bezier(.7,0,.15,1); --m-suave:cubic-bezier(.25,.6,.3,1); --m-micro:240ms; --m-medio:620ms; --m-largo:1150ms;
+}

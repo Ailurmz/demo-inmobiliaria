@@ -1,0 +1,4 @@
+render/
+__pycache__/
+*.blend*
+.DS_Store
